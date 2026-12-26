@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 106">
+<defs><linearGradient id="sheet" x2=".5" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffdf3"/><stop offset=".7" stop-color="#ffedb8"/><stop offset="1" stop-color="#eab05d"/></linearGradient><linearGradient id="cover" x2=".1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#2789b1"/><stop offset="1" stop-color="#265b91"/></linearGradient><linearGradient id="gold" x2=".15" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe878"/><stop offset="1" stop-color="#f6a626"/></linearGradient></defs>
+<ellipse cx="60" cy="97" rx="51" ry="5" fill="#463369" opacity=".17"/>
+<path d="M22 48q20-6 38 6 18-12 38-6l15 41q-29-4-53 10-24-14-53-10z" fill="url(#cover)" stroke="#214b75" stroke-width="3" stroke-linejoin="round"/>
+<path d="M22 44q20-4 38 8 18-12 38-8l11 40q-26-3-49 10-23-13-49-10z" fill="#eab66b" stroke="#a67444" stroke-width="2" stroke-linejoin="round"/>
+<path d="M24 41q18-6 36 9 18-15 36-9l10 36q-25-2-46 11-21-13-46-11z" fill="url(#sheet)" stroke="#b58245" stroke-width="2" stroke-linejoin="round"/>
+<path d="M60 51v36" stroke="#bf8953" stroke-width="2"/><path d="M28 51q12-2 24 6m-26 2q13-2 26 6m-29 3q13-2 29 6m16-17q12-8 24-6M68 65q13-8 26-6m-26 15q16-8 29-6" fill="none" stroke="#9b7355" stroke-opacity=".67" stroke-width="1.7" stroke-linecap="round"/>
+<path d="M79 7c-3 8 1 17 13 18a15 15 0 1 1-13-18z" fill="url(#gold)" stroke="#c47b31" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M48 11l3.4 7.2 8 .9-5.8 5.5 1.6 8-7.2-4-7.2 4 1.6-8-5.8-5.5 8-.9z" fill="url(#gold)" stroke="#c47b31" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M20 24v12m-6-6h12m79-6v10m-5-5h10m-78 3v8m-4-4h8" fill="none" stroke="#937be8" stroke-width="2.4" stroke-linecap="round"/><circle cx="98" cy="14" r="2.7" fill="#2dc6b4"/><circle cx="58" cy="36" r="2.2" fill="#f17762"/>
+</svg>

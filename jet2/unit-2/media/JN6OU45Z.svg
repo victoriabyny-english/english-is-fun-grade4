@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126 39" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="2" y1="5" x2="119" y2="35" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8d36d" stop-opacity=".18"/><stop offset=".28" stop-color="#f4c64f" stop-opacity=".53"/><stop offset=".66" stop-color="#f2bf3b" stop-opacity=".43"/><stop offset="1" stop-color="#f7d47e" stop-opacity=".17"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="3" y1="29" x2="123" y2="11" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e7a928" stop-opacity=".07"/><stop offset=".52" stop-color="#dca330" stop-opacity=".25"/><stop offset="1" stop-color="#e8b745" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wash)" d="M7 12c8-3 17-4 27-5l46-3c17-1 29-2 39 0l-2 4 7 2-4 4 3 4-5 4 4 3-10 3 3 4c-16 3-36 3-56 4-22 1-42 3-53 1l3-3-7-2 4-5-5-3 6-4-3-3z"/>
+  <path d="M6 16c35-8 73-10 114-11M5 28c40-6 77-7 119-12M9 35c30-3 69-4 103-8" stroke="url(#edge)" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M18 14c30-5 66-5 89-9M10 29c36-6 69-5 102-8M18 34c27-1 65-4 87-7" stroke="#fff2b7" stroke-opacity=".39" stroke-width=".8" stroke-linecap="round"/>
+</svg>
